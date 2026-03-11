@@ -1,0 +1,8 @@
+{
+  "mean": 522.0,
+  "std": 814.0,
+  "p99_clip": 6000.0,
+  "appliance_max": [3100.0, 300.0, 2500.0, 3000.0, 2500.0],
+  "appliance_min": [0.0, 0.0, 0.0, 0.0, 0.0],
+  "appliance_names": ["kettle", "fridge", "washing_machine", "microwave", "dish_washer"]
+}

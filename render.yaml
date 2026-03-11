@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: nilm-smart-api
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    plan: free
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false          # Set manually in Render dashboard
+      - key: TARIFF_INR_PER_KWH
+        value: "8.0"

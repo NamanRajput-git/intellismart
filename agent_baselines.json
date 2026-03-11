@@ -1,0 +1,32 @@
+{
+  "kettle": {
+    "mean_watts": 2000.0,
+    "std_watts": 300.0,
+    "mean_daily_hours": 0.2,
+    "mean_cycles_per_day": 5
+  },
+  "fridge": {
+    "mean_watts": 80.0,
+    "std_watts": 20.0,
+    "mean_daily_hours": 12.0,
+    "mean_cycles_per_day": 1
+  },
+  "washing_machine": {
+    "mean_watts": 950.0,
+    "std_watts": 180.0,
+    "mean_daily_hours": 1.5,
+    "mean_cycles_per_day": 1
+  },
+  "microwave": {
+    "mean_watts": 900.0,
+    "std_watts": 150.0,
+    "mean_daily_hours": 0.2,
+    "mean_cycles_per_day": 3
+  },
+  "dish_washer": {
+    "mean_watts": 1200.0,
+    "std_watts": 200.0,
+    "mean_daily_hours": 1.2,
+    "mean_cycles_per_day": 1
+  }
+}
